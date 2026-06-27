@@ -1,0 +1,10 @@
+node_modules/
+out/
+.remotion/
+.venv/
+*.log
+scripts/voices/*.onnx
+public/vo/*.wav
+.env.local
+public/img/
+.venv-cut/

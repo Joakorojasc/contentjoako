@@ -1,0 +1,28 @@
+=== PROMPTS DE IMAGEN — pegá en Gemini (Nano Banana) ===
+
+PASO 1 — pegá esto UNA vez al inicio del chat (fija el estilo):
+Voy a pedirte imágenes para un carrusel de Instagram sobre IA. Mantené SIEMPRE el
+mismo estilo: film still cinematográfico, vertical retrato 4:5 (1080x1350), oscuro y
+moody, con acentos de luz naranja y morada, profundidad de campo corta, fotorealista,
+alto detalle, sin texto y sin logos.
+
+PASO 2 — pedí una por una y guardá en ESTA carpeta con el nombre indicado.
+(Son fondos abstractos/limpios para que el texto resalte; variá un poco cada uno.)
+
+→ slide1.png
+Fondo cinematográfico oscuro con partículas y haces de luz naranja y morada flotando,
+elegante y premium.
+
+→ slide2.png
+Fondo oscuro minimalista con una suave neblina iluminada en naranja desde un lado,
+limpio y cinematográfico.
+
+→ slide3.png
+Fondo oscuro con un degradado suave de morado a negro y un sutil destello de luz,
+elegante y limpio.
+
+→ slide4.png
+Fondo cinematográfico oscuro con bokeh cálido naranja y morado desenfocado, premium
+y limpio.
+
+(4 imágenes, sin personaje)
